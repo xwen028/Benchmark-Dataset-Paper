@@ -1,0 +1,238 @@
+{
+    "schema_version": "3.1",
+    "case_id": "BD_NICRH_1728",
+    "source_institution": "BD_NICRH",
+    "source_cohort": "adult",
+    "data_split": null,
+    "demographics": {
+        "age": 85,
+        "gender": "Male"
+    },
+    "clinical_evaluation": {
+        "indication": "Voice change",
+        "findings": "Normal FOL FIndings. Dr. Md. Rakibus Saleheen Registrar ENT ONCOLOGY",
+        "disorder_status": null,
+        "referral_grade": null,
+        "medication": "10% lidocaine spary",
+        "advice": null
+    },
+    "anatomical_regions": {
+        "nasal_cavity": {
+            "text_description": null,
+            "disorder_status": null,
+            "subsites": {
+                "nasal_vestibule": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "nasal_septum": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "inferior_turbinate": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "middle_turbinate": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "left_anterior_nasal_space": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "right_anterior_nasal_space": {
+                    "text_description": null,
+                    "disorder_status": null
+                }
+            }
+        },
+        "nasopharynx": {
+            "text_description": "Normal",
+            "disorder_status": null,
+            "subsites": {
+                "roof_posterior_wall": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "adenoid": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "left_fossa_of_rosenmuller": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "right_fossa_of_rosenmuller": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "left_eustachian_tube_orifice": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "right_eustachian_tube_orifice": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "left_torus_tubarius": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "right_torus_tubarius": {
+                    "text_description": null,
+                    "disorder_status": null
+                }
+            }
+        },
+        "oropharynx": {
+            "text_description": "Normal",
+            "disorder_status": null,
+            "subsites": {
+                "soft_palate": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "base_of_tongue": {
+                    "text_description": "Normal",
+                    "disorder_status": null
+                },
+                "left_vallecula": {
+                    "text_description": "Normal",
+                    "disorder_status": null
+                },
+                "right_vallecula": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "left_palatine_tonsil": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "right_palatine_tonsil": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "posterior_oropharyngeal_wall": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "left_lateral_oropharyngeal_wall": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "right_lateral_oropharyngeal_wall": {
+                    "text_description": null,
+                    "disorder_status": null
+                }
+            }
+        },
+        "hypopharynx": {
+            "text_description": null,
+            "disorder_status": null,
+            "subsites": {
+                "left_pyriform_sinus": {
+                    "text_description": "Normal",
+                    "disorder_status": null
+                },
+                "right_pyriform_sinus": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "postcricoid_area": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "posterior_hypopharyngeal_wall": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "left_arytenoid_region": {
+                    "text_description": "Normal",
+                    "disorder_status": null
+                },
+                "right_arytenoid_region": {
+                    "text_description": null,
+                    "disorder_status": null
+                }
+            }
+        },
+        "larynx": {
+            "text_description": null,
+            "disorder_status": null,
+            "subsites": {
+                "epiglottis": {
+                    "text_description": "Normal",
+                    "disorder_status": null
+                },
+                "left_aryepiglottic_fold": {
+                    "text_description": "Normal",
+                    "disorder_status": null
+                },
+                "right_aryepiglottic_fold": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "left_arytenoid": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "right_arytenoid": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "left_false_vocal_cord": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "right_false_vocal_cord": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "laryngeal_ventricle": {
+                    "text_description": "Normal",
+                    "disorder_status": null
+                },
+                "left_true_vocal_cord": {
+                    "text_description": "Normal",
+                    "disorder_status": null
+                },
+                "right_true_vocal_cord": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "anterior_commissure": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "posterior_commissure": {
+                    "text_description": null,
+                    "disorder_status": null
+                },
+                "subglottis": {
+                    "text_description": "Normal",
+                    "disorder_status": null
+                }
+            }
+        }
+    },
+    "file_paths": {
+        "images_path": null,
+        "video_path": null,
+        "annotation_paths": {
+            "classification": null,
+            "segmentation": null,
+            "object_detection": null
+        }
+    },
+    "other_information": {
+        "visit_date": "22-10-2023",
+        "device": "OLYMPUS -ENF-VT3",
+        "procedure": "FOL",
+        "resolution": null,
+        "image_size": null,
+        "light_source": null,
+        "image_file_format": null,
+        "video_file_format": null
+    }
+}
